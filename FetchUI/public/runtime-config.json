@@ -1,0 +1,8 @@
+{
+  "apiBaseUrl": "https://localhost:7001/api",
+  "sessionPromptSeconds": 120,
+  "sessionGraceSeconds": 60,
+  "apiTimeoutMs": 30000,
+  "connectivityBannerEnabled": true,
+  "connectivityPingPath": "/"
+}
